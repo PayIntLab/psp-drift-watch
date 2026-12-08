@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:38:36.472122Z",
+  "generated_at": "2026-12-08T11:43:59.198381Z",
   "sources": {
     "stripe-openapi": {
       "platform": "Stripe",
@@ -7,8 +7,8 @@
       "kind": "github_commits",
       "signal": "field_default",
       "ok": true,
-      "fingerprint": "a247654c030daab5b5971d3a8d6deba1f44e6ff2",
-      "detail": "a247654c 2026-12-05T17:03:39Z | Update all OpenAPI canary for development"
+      "fingerprint": "2d76dce1561f7c1ac259808bd27ae851ae4dbc6d",
+      "detail": "2d76dce1 2026-12-07T22:03:47Z | Update all OpenAPI canary for development"
     },
     "stripe-node-release": {
       "platform": "Stripe",
@@ -34,8 +34,8 @@
       "kind": "github_commits",
       "signal": "api_version",
       "ok": true,
-      "fingerprint": "338426462e95b719302f26a1a354cab9a884c0f7",
-      "detail": "33842646 2026-12-04T13:19:38Z | spec release"
+      "fingerprint": "761de6c4cd72c146139fe5bf10aedeed6efef6c2",
+      "detail": "761de6c4 2026-12-07T09:52:15Z | spec release"
     },
     "paypal-orders-release-notes": {
       "platform": "PayPal",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:28:06.245648Z",
+  "generated_at": "2026-12-10T15:09:56.292463Z",
   "sources": {
     "stripe-openapi": {
       "platform": "Stripe",
@@ -7,8 +7,8 @@
       "kind": "github_commits",
       "signal": "field_default",
       "ok": true,
-      "fingerprint": "4edc128bbe1de5b8b2ff59f1e4fbb8ed2cf6cb7a",
-      "detail": "4edc128b 2026-12-08T22:03:35Z | Update all OpenAPI canary for development"
+      "fingerprint": "12f4cf9a32a3ae183b749e49bd2d3b0fbac7d336",
+      "detail": "12f4cf9a 2026-12-09T22:03:47Z | Update all OpenAPI canary for development"
     },
     "stripe-node-release": {
       "platform": "Stripe",
@@ -25,8 +25,8 @@
       "kind": "github_commits",
       "signal": "field_default",
       "ok": true,
-      "fingerprint": "90e8041ffe02d80c452d2b476bedd59a8d219bdc",
-      "detail": "90e8041f 2026-04-07T22:49:49Z | Update payments_payment_v2.json (#45)"
+      "fingerprint": "1d6f9b9ef2c04cac3e06762addbcb02c5cf93a01",
+      "detail": "1d6f9b9e 2026-12-10T06:01:35Z | Update README.md"
     },
     "adyen-openapi": {
       "platform": "Adyen",

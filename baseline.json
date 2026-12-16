@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:06:18.945116Z",
+  "generated_at": "2026-12-16T12:09:25.044911Z",
   "sources": {
     "stripe-openapi": {
       "platform": "Stripe",
@@ -7,8 +7,8 @@
       "kind": "github_commits",
       "signal": "field_default",
       "ok": true,
-      "fingerprint": "9bc1e212b9e30211cfa7a29867417e1ee427d6bc",
-      "detail": "9bc1e212 2026-12-15T18:40:52Z | Update OpenAPI specification for GA and public preview"
+      "fingerprint": "722bbbf64466288983b658a3fb8bf755e119b728",
+      "detail": "722bbbf6 2026-12-15T23:28:47Z | Read GitHub App IDs from variables instead of secrets (#219)"
     },
     "stripe-node-release": {
       "platform": "Stripe",

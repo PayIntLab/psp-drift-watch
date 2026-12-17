@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:09:25.044911Z",
+  "generated_at": "2026-12-17T06:57:59.264096Z",
   "sources": {
     "stripe-openapi": {
       "platform": "Stripe",
@@ -7,8 +7,8 @@
       "kind": "github_commits",
       "signal": "field_default",
       "ok": true,
-      "fingerprint": "722bbbf64466288983b658a3fb8bf755e119b728",
-      "detail": "722bbbf6 2026-12-15T23:28:47Z | Read GitHub App IDs from variables instead of secrets (#219)"
+      "fingerprint": "920f49f142fa1e2e27890fc3cac34114ca450ad0",
+      "detail": "920f49f1 2026-12-17T02:38:56Z | Update OpenAPI specification for private preview"
     },
     "stripe-node-release": {
       "platform": "Stripe",
@@ -34,8 +34,8 @@
       "kind": "github_commits",
       "signal": "api_version",
       "ok": true,
-      "fingerprint": "ed4694bce0337dc7a9b175d8b640a17ceb7fbfd4",
-      "detail": "ed4694bc 2026-12-15T13:27:46Z | spec release"
+      "fingerprint": "b67c8184f98d9379a2ba7d9aec180cc56e946249",
+      "detail": "b67c8184 2026-12-16T16:10:49Z | spec release"
     },
     "paypal-orders-release-notes": {
       "platform": "PayPal",

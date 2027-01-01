@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:46:46.200055Z",
+  "generated_at": "2027-01-01T07:57:27.867029Z",
   "sources": {
     "stripe-openapi": {
       "platform": "Stripe",
@@ -7,8 +7,8 @@
       "kind": "github_commits",
       "signal": "field_default",
       "ok": true,
-      "fingerprint": "c5e0ff9a895ac37de637b4f97ff0c0df47c86a5a",
-      "detail": "c5e0ff9a 2026-12-30T22:04:18Z | Update all OpenAPI canary for development"
+      "fingerprint": "659d57df0bc18a5d473acdb5b2c42c667ba2485e",
+      "detail": "659d57df 2026-12-31T17:03:51Z | Update all OpenAPI canary for development"
     },
     "stripe-node-release": {
       "platform": "Stripe",
